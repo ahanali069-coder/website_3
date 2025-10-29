@@ -1,0 +1,658 @@
+{
+  "England": {
+    "Bedfordshire": [
+      "Bedford",
+      "Luton",
+      "Dunstable",
+      "Leighton Buzzard",
+      "Houghton Regis",
+      "Ampthill",
+      "Sandy",
+      "Woburn",
+      "Flitwick",
+      "Hitchin",
+      "Biggleswade"
+    ],
+    "Berkshire": [
+      "Reading",
+      "Slough",
+      "Windsor",
+      "Maidenhead",
+      "Bracknell",
+      "Newbury",
+      "Ascot",
+      "Cookham",
+      "Eton",
+      "Wokingham",
+      "Datchet"
+    ],
+    "Bristol": [
+      "Bristol",
+      "Clifton",
+      "Redland",
+      "Kingswood",
+      "Filwood",
+      "Bedminster",
+      "St Pauls"
+    ],
+    "Buckinghamshire": [
+      "Aylesbury",
+      "High Wycombe",
+      "Milton Keynes",
+      "Amersham",
+      "Buckingham",
+      "Beaconsfield",
+      "Chesham",
+      "Princes Risborough",
+      "Marlow",
+      "Great Missenden"
+    ],
+    "Cambridgeshire": [
+      "Cambridge",
+      "Peterborough",
+      "Huntingdon",
+      "St Ives",
+      "Ely",
+      "March",
+      "St Neots",
+      "Chatteris",
+      "Ramsey",
+      "Whittlesey"
+    ],
+    "Cheshire": [
+      "Chester",
+      "Macclesfield",
+      "Crewe",
+      "Wilmslow",
+      "Warrington",
+      "Congleton",
+      "Northwich",
+      "Ellesmere Port",
+      "Runcorn",
+      "Knutsford",
+      "Neston"
+    ],
+    "Cornwall": [
+      "Truro",
+      "Penzance",
+      "Falmouth",
+      "St Ives",
+      "Newquay",
+      "Bodmin",
+      "Redruth",
+      "Camborne",
+      "Launceston",
+      "Saltash",
+      "St Austell"
+    ],
+    "Cumbria": [
+      "Carlisle",
+      "Kendal",
+      "Workington",
+      "Whitehaven",
+      "Barrow-in-Furness",
+      "Windermere",
+      "Penrith",
+      "Ulverston",
+      "Kirkby Lonsdale",
+      "Maryport"
+    ],
+    "Derbyshire": [
+      "Derby",
+      "Chesterfield",
+      "Matlock",
+      "Buxton",
+      "Belper",
+      "Ilkeston",
+      "Bakewell",
+      "Ripley",
+      "Ashbourne",
+      "Eckington"
+    ],
+    "Devon": [
+      "Exeter",
+      "Plymouth",
+      "Torquay",
+      "Barnstaple",
+      "Tiverton",
+      "Dartmouth",
+      "Ilfracombe",
+      "Newton Abbot",
+      "Bideford",
+      "Paignton"
+    ],
+    "Dorset": [
+      "Bournemouth",
+      "Poole",
+      "Dorchester",
+      "Weymouth",
+      "Shaftesbury",
+      "Bridport",
+      "Wimborne Minster",
+      "Sherborne",
+      "Gillingham",
+      "Lyme Regis"
+    ],
+    "Durham": [
+      "Durham",
+      "Hartlepool",
+      "Darlington",
+      "Bishop Auckland",
+      "Newton Aycliffe",
+      "Seaham",
+      "Stanley",
+      "Consett",
+      "Chester-le-Street",
+      "Spennymoor"
+    ],
+    "East Riding of Yorkshire": [
+      "Kingston upon Hull",
+      "Bridlington",
+      "Beverley",
+      "Goole",
+      "Hornsea",
+      "Withernsea",
+      "Pocklington",
+      "Cottingham",
+      "Hessle",
+      "Market Weighton"
+    ],
+    "East Sussex": [
+      "Brighton",
+      "Hove",
+      "Eastbourne",
+      "Hastings",
+      "Lewes",
+      "Bexhill-on-Sea",
+      "Seaford",
+      "Crowborough",
+      "Rye",
+      "Battle"
+    ],
+    "Essex": [
+      "Chelmsford",
+      "Colchester",
+      "Southend-on-Sea",
+      "Basildon",
+      "Harlow",
+      "Clacton-on-Sea",
+      "Braintree",
+      "Maldon",
+      "Grays",
+      "Chelmsford"
+    ],
+    "Gloucestershire": [
+      "Gloucester",
+      "Cheltenham",
+      "Stroud",
+      "Cirencester",
+      "Tewkesbury",
+      "Dursley",
+      "Cinderford",
+      "Lydney",
+      "Stonehouse",
+      "Mitcheldean"
+    ],
+    "Greater London": [
+      "City of London",
+      "Westminster",
+      "Camden",
+      "Hackney",
+      "Croydon",
+      "Lewisham",
+      "Bromley",
+      "Hounslow",
+      "Ealing",
+      "Kensington",
+      "Kensington and Chelsea"
+    ],
+    "Greater Manchester": [
+      "Manchester",
+      "Salford",
+      "Stockport",
+      "Oldham",
+      "Bolton",
+      "Bury",
+      "Rochdale",
+      "Tameside",
+      "Trafford",
+      "Wigan"
+    ],
+    "Hampshire": [
+      "Southampton",
+      "Portsmouth",
+      "Winchester",
+      "Basingstoke",
+      "Andover",
+      "Fleet",
+      "Eastleigh",
+      "Fareham",
+      "Waterlooville",
+      "Romsey"
+    ],
+    "Herefordshire": [
+      "Hereford",
+      "Leominster",
+      "Ross-on-Wye",
+      "Ledbury",
+      "Kington",
+      "Bromyard"
+    ],
+    "Hertfordshire": [
+      "St Albans",
+      "Watford",
+      "Hemel Hempstead",
+      "Hertford",
+      "Stevenage",
+      "Harpenden",
+      "Welwyn Garden City",
+      "Bishop's Stortford",
+      "Hoddesdon",
+      "Radlett"
+    ],
+    "Isle of Wight": [
+      "Newport (IoW)",
+      "Ryde",
+      "Cowes",
+      "Sandown",
+      "Shanklin",
+      "Ventnor",
+      "Bembridge"
+    ],
+    "Kent": [
+      "Maidstone",
+      "Canterbury",
+      "Dartford",
+      "Gillingham",
+      "Ashford",
+      "Dover",
+      "Folkestone",
+      "Tunbridge Wells",
+      "Tonbridge",
+      "Rochester"
+    ],
+    "Lancashire": [
+      "Lancaster",
+      "Blackpool",
+      "Preston",
+      "Burnley",
+      "Accrington",
+      "Morecambe",
+      "Nelson",
+      "Fleetwood",
+      "Padiham",
+      "Clitheroe"
+    ],
+    "Leicestershire": [
+      "Leicester",
+      "Loughborough",
+      "Hinckley",
+      "Melton Mowbray",
+      "Coalville",
+      "Market Harborough",
+      "Ashby-de-la-Zouch"
+    ],
+    "Lincolnshire": [
+      "Lincoln",
+      "Grimsby",
+      "Scunthorpe",
+      "Boston",
+      "Skegness",
+      "Spalding",
+      "Gainsborough",
+      "Sleaford",
+      "Bourne",
+      "Horncastle"
+    ],
+    "Merseyside": [
+      "Liverpool",
+      "St Helens",
+      "Southport",
+      "Birkenhead",
+      "Bootle",
+      "Wallasey",
+      "Hoylake"
+    ],
+    "Norfolk": [
+      "Norwich",
+      "Great Yarmouth",
+      "King's Lynn",
+      "Thetford",
+      "Dereham",
+      "Wymondham",
+      "Fakenham",
+      "Aylsham",
+      "Cromer",
+      "Downham Market"
+    ],
+    "North Yorkshire": [
+      "York",
+      "Harrogate",
+      "Scarborough",
+      "Ripon",
+      "Whitby",
+      "Selby",
+      "Richmond",
+      "Skipton",
+      "Malton",
+      "Ilkley"
+    ],
+    "Northamptonshire": [
+      "Northampton",
+      "Kettering",
+      "Corby",
+      "Wellingborough",
+      "Rushden",
+      "Daventry",
+      "Towcester",
+      "Rothwell"
+    ],
+    "Northumberland": [
+      "Hexham",
+      "Berwick-upon-Tweed",
+      "Morpeth",
+      "Ashington",
+      "Cramlington",
+      "Alnwick",
+      "Blyth",
+      "Newbiggin-by-the-Sea"
+    ],
+    "Nottinghamshire": [
+      "Nottingham",
+      "Mansfield",
+      "Worksop",
+      "Newark-on-Trent",
+      "Beeston",
+      "Retford",
+      "Stapleford"
+    ],
+    "Oxfordshire": [
+      "Oxford",
+      "Banbury",
+      "Bicester",
+      "Abingdon",
+      "Didcot",
+      "Witney",
+      "Wantage",
+      "Henley-on-Thames",
+      "Thame"
+    ],
+    "Rutland": [
+      "Oakham",
+      "Uppingham",
+      "Ketton",
+      "Barleythorpe"
+    ],
+    "Shropshire": [
+      "Shrewsbury",
+      "Telford",
+      "Oswestry",
+      "Ludlow",
+      "Bridgnorth",
+      "Market Drayton",
+      "Whitchurch"
+    ],
+    "Somerset": [
+      "Taunton",
+      "Bath",
+      "Yeovil",
+      "Wells",
+      "Bridgwater",
+      "Frome",
+      "Street",
+      "Minehead",
+      "Burnham-on-Sea",
+      "Shepton Mallet"
+    ],
+    "South Yorkshire": [
+      "Sheffield",
+      "Rotherham",
+      "Barnsley",
+      "Doncaster",
+      "Penistone",
+      "Thurnscoe"
+    ],
+    "Staffordshire": [
+      "Stoke-on-Trent",
+      "Stafford",
+      "Tamworth",
+      "Lichfield",
+      "Cannock",
+      "Burton upon Trent",
+      "Leek",
+      "Uttoxeter"
+    ],
+    "Suffolk": [
+      "Ipswich",
+      "Bury St Edmunds",
+      "Lowestoft",
+      "Felixstowe",
+      "Sudbury",
+      "Haverhill",
+      "Newmarket",
+      "Hadleigh"
+    ],
+    "Surrey": [
+      "Guildford",
+      "Woking",
+      "Epsom",
+      "Staines-upon-Thames",
+      "Redhill",
+      "Cobham",
+      "Reigate",
+      "Godalming",
+      "Leatherhead"
+    ],
+    "Tyne and Wear": [
+      "Newcastle upon Tyne",
+      "Sunderland",
+      "Gateshead",
+      "Tynemouth",
+      "North Shields",
+      "South Shields"
+    ],
+    "Warwickshire": [
+      "Warwick",
+      "Leamington Spa",
+      "Nuneaton",
+      "Rugby",
+      "Stratford-upon-Avon",
+      "Kenilworth"
+    ],
+    "West Midlands": [
+      "Birmingham",
+      "Coventry",
+      "Wolverhampton",
+      "Dudley",
+      "Walsall",
+      "Solihull",
+      "Sutton Coldfield"
+    ],
+    "West Sussex": [
+      "Chichester",
+      "Crawley",
+      "Worthing",
+      "Horsham",
+      "Bognor Regis",
+      "Shoreham-by-Sea"
+    ],
+    "West Yorkshire": [
+      "Leeds",
+      "Bradford",
+      "Wakefield",
+      "Huddersfield",
+      "Halifax",
+      "Pudsey",
+      "Keighley"
+    ],
+    "Wiltshire": [
+      "Swindon",
+      "Trowbridge",
+      "Salisbury",
+      "Chippenham",
+      "Marlborough",
+      "Calne",
+      "Tidworth"
+    ],
+    "Worcestershire": [
+      "Worcester",
+      "Kidderminster",
+      "Malvern",
+      "Evesham",
+      "Droitwich Spa",
+      "Bromsgrove"
+    ]
+  },
+  "Wales": {
+    "Anglesey": [
+      "Holyhead",
+      "Llangefni",
+      "Benllech",
+      "Beaumaris",
+      "Amlwch"
+    ],
+    "Blaenau Gwent": [
+      "Abertillery",
+      "Ebbw Vale",
+      "Tredegar",
+      "Treharris"
+    ],
+    "Bridgend": [
+      "Bridgend",
+      "Porthcawl",
+      "Maesteg",
+      "Ogmore-by-Sea"
+    ],
+    "Caerphilly": [
+      "Caerphilly",
+      "Blackwood",
+      "Ystrad Mynach",
+      "Risca",
+      "Newbridge"
+    ],
+    "Cardiff": [
+      "Cardiff",
+      "Penarth",
+      "Lisvane",
+      "Rhiwbina",
+      "Canton",
+      "Roath"
+    ],
+    "Carmarthenshire": [
+      "Carmarthen",
+      "Llanelli",
+      "Ammanford",
+      "Kidwelly",
+      "Whitland"
+    ],
+    "Ceredigion": [
+      "Aberystwyth",
+      "Cardigan",
+      "Lampeter",
+      "New Quay",
+      "Aberaeron"
+    ],
+    "Conwy": [
+      "Llandudno",
+      "Conwy",
+      "Colwyn Bay",
+      "Llanrwst",
+      "Deganwy"
+    ],
+    "Denbighshire": [
+      "Rhyl",
+      "Denbigh",
+      "Prestatyn",
+      "Ruthin",
+      "St Asaph"
+    ],
+    "Flintshire": [
+      "Flint",
+      "Mold",
+      "Connah's Quay",
+      "Holywell",
+      "Buckley"
+    ],
+    "Gwynedd": [
+      "Bangor",
+      "Caernarfon",
+      "Pwllheli",
+      "Porthmadog",
+      "Blaenau Ffestiniog"
+    ],
+    "Merthyr Tydfil": [
+      "Merthyr Tydfil",
+      "Treharris",
+      "Troed-y-rhiw"
+    ],
+    "Monmouthshire": [
+      "Monmouth",
+      "Abergavenny",
+      "Chepstow",
+      "Caldicot",
+      "Usk"
+    ],
+    "Neath Port Talbot": [
+      "Neath",
+      "Port Talbot",
+      "Pontardawe",
+      "Margam",
+      "Briton Ferry"
+    ],
+    "Newport": [
+      "Newport",
+      "Caerleon",
+      "Rogerstone",
+      "Cwmbran (adjacent)"
+    ],
+    "Pembrokeshire": [
+      "Haverfordwest",
+      "Pembroke",
+      "Tenby",
+      "Milford Haven",
+      "Fishguard",
+      "Narberth"
+    ],
+    "Powys": [
+      "Llandrindod Wells",
+      "Brecon",
+      "Newtown",
+      "Welshpool",
+      "Knighton",
+      "Hay-on-Wye"
+    ],
+    "Rhondda Cynon Taf": [
+      "Pontypridd",
+      "Aberdare",
+      "Tonypandy",
+      "Porth",
+      "Ferndale"
+    ],
+    "Swansea": [
+      "Swansea",
+      "Gorseinon",
+      "Neath",
+      "Mumbles",
+      "Sketty",
+      "Morriston"
+    ],
+    "Torfaen": [
+      "Cwmbran",
+      "Pontypool",
+      "Panteg"
+    ],
+    "Vale of Glamorgan": [
+      "Barry",
+      "Penarth",
+      "Llantwit Major",
+      "Rhoose",
+      "Cowbridge"
+    ],
+    "Wrexham": [
+      "Wrexham",
+      "Rhosllanerchrugog",
+      "Chirk",
+      "Rhosymedre"
+    ]
+  }
+}
